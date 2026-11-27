@@ -1,7 +1,29 @@
 # ==========================================
 # 规则名称: Talkatone
 # 适用平台: Loon
-# 规则描述: 包含核心域名、依赖验证及语音 IP 网段
+# 更新时间: 2026-11-27
+# 策略建议: United States
+# ==========================================
+
+# > Talkatone Core Domains
+DOMAIN-SUFFIX,talkatone.com
+DOMAIN-SUFFIX,tktn.be
+DOMAIN-SUFFIX,tktn.at
+DOMAIN-KEYWORD,talkatone
+
+# > Dependencies & Validation这个确实是旧版，存在部分代理规则与广告拦截规则冲突的问题。建议按照刚才 QX 优化后的规则，拆分成两个独立文件。
+
+## 一、Talkatone-Loon.list
+
+保留核心服务和语音媒体规则，统一使用美国代理，共20条。
+
+```ini
+# ==========================================
+# 规则名称: Talkatone
+# 适用平台: Loon
+# 更新时间: 2026-11-27
+# 规则描述: 核心域名、依赖验证及语音媒体-2026.11.27
+# 策略建议: United States
 # ==========================================
 
 # > Talkatone Core Domains
@@ -13,50 +35,19 @@ DOMAIN-KEYWORD,talkatone
 # > Dependencies & Validation
 DOMAIN-SUFFIX,mobilefuse.com
 DOMAIN-SUFFIX,inmobi.com
+DOMAIN-SUFFIX,inner-active.mobi
 DOMAIN-SUFFIX,crashlytics.com
 DOMAIN-SUFFIX,kochava.com
 DOMAIN-SUFFIX,cohere.com
 DOMAIN-SUFFIX,agkn.com
 DOMAIN-SUFFIX,ip-api.com
+DOMAIN-SUFFIX,tenor.com
 
-# > Voice & Media Servers (IP-CIDR)
+# > Voice & Media Servers
 IP-CIDR,50.117.27.0/24,no-resolve
 IP-CIDR,69.46.75.0/24,no-resolve
 IP-CIDR,205.164.56.0/24,no-resolve
 IP-CIDR,63.251.124.0/24,no-resolve
 IP-CIDR,204.145.72.0/24,no-resolve
-
-# >去广告
-DOMAIN-SUFFIX,impression.link,REJECT
-DOMAIN-SUFFIX,jampp.com,REJECT
-DOMAIN-SUFFIX,adrta.com,REJECT
-DOMAIN-SUFFIX,googlesyndication-cn.com,REJECT
-DOMAIN-SUFFIX,doubleclick-cn.net,REJECT
-DOMAIN-SUFFIX,fonts.gstatic.cn,REJECT
-DOMAIN-SUFFIX,pomodoromedia.com,REJECT
-DOMAIN-SUFFIX,zemanta.com,REJECT
-DOMAIN-SUFFIX,mobilefuse.com,REJECT
-DOMAIN-SUFFIX,outbrainimg.com,REJECT
-DOMAIN-SUFFIX,trustarc.com,REJECT
-DOMAIN-SUFFIX,truste.com,REJECT
-DOMAIN-SUFFIX,adsrvr.org,REJECT
-DOMAIN-SUFFIX,outbrain.com,REJECT
-DOMAIN-SUFFIX,inhousedsp.com,REJECT
-DOMAIN-SUFFIX,i.sng.link,REJECT
-DOMAIN-SUFFIX,inner-active.mobi,REJECT
-DOMAIN-SUFFIX,richmob.cn,REJECT
-DOMAIN-SUFFIX,amazon-adsystem.com,REJECT
-DOMAIN-SUFFIX,ads.pubmatic.com,REJECT
-DOMAIN-SUFFIX,bidder.criteo.com,REJECT
-DOMAIN-SUFFIX,gum.criteo.com,REJECT
-DOMAIN-SUFFIX,smaato.net,REJECT
-DOMAIN-SUFFIX,spadsync.com,REJECT
-DOMAIN-SUFFIX,ads.inmobi.com,REJECT
-DOMAIN-SUFFIX,akamaized.net,REJECT
-DOMAIN-SUFFIX,spadsync.com,REJECT
-DOMAIN-SUFFIX,tpc.googlesyndication.com,REJECT
-DOMAIN-SUFFIX,googleadsserving.cn,REJECT
-DOMAIN-SUFFIX,googleads.g.doubleclick.net,REJECT
-DOMAIN-SUFFIX,inner-active.mobi,REJECT
-DOMAIN-SUFFIX,4dvertible.com,REJECT
-DOMAIN-SUFFIX,smadex.com,REJECT
+IP-CIDR,216.172.154.0/24,no-resolve
+IP-CIDR,198.24.163.29/32,no-resolve
