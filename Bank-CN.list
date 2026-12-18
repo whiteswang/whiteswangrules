@@ -1,0 +1,114 @@
+# ==================================================
+# China Banking & Payment - Clash / Mihomo
+# Author: Shawn
+# Version: V3.0
+# Updated: 2026-12-18
+# Behavior: domain
+# Format: text
+# Policy: DIRECT / 国内银行及支付直连
+# Total Domains: 35
+# ==================================================
+#
+# 使用 +.domain 匹配主域名及各级子域名
+# 不使用 DOMAIN-KEYWORD，避免短关键词误匹配
+# 国内银行及支付直接走 DIRECT，无需独立策略组
+# 建议 nameserver-policy 使用国内 DoH，fake-ip-filter 使用本规则集
+# 不包含加拿大保险公司 icbc.com、已停用的农行 95599.cn
+# 部分历史及集团关联域名保留兼容，非完整银行 App 域名清单
+#
+# ==================================================
+
+# =========================================
+# 01. 国有大型商业银行
+# =========================================
+
+# 中国工商银行
++.icbc.com.cn
++.icbc-ltd.com
+
+# 中国建设银行
++.ccb.com
++.ccb.com.cn
+
+# 中国农业银行
++.abchina.com
++.abchina.com.cn
+
+# 中国银行
++.boc.cn
++.bankofchina.com
+
+# 中国邮政储蓄银行
++.psbc.com
++.psbc.cn
+
+# 交通银行
++.bankcomm.com
+
+# =========================================
+# 02. 全国性股份制商业银行
+# =========================================
+
+# 招商银行
++.cmbchina.com
++.cmbimg.cn
+
+# 浦发银行
++.spdb.com.cn
+
+# 中信银行
++.citicbank.com
+
+# 兴业银行
++.cib.com.cn
+
+# 平安集团及平安银行（包含其他金融服务）
++.pingan.com
++.pingan.com.cn
+
+# 光大银行
++.cebbank.com
+
+# 民生银行
++.cmbc.com.cn
+
+# 华夏银行
++.hxb.com.cn
+
+# 广发银行
++.cgbchina.com.cn
+
+# =========================================
+# 03. 常用城市及农村商业银行
+# =========================================
+
+# 北京银行
++.bankofbeijing.com.cn
+
+# 上海银行
++.bosc.cn
++.bankofshanghai.com
++.bankofshanghai.com.cn
+
+# 宁波银行
++.nbcb.com.cn
+
+# 上海农商银行
++.srcb.com
+
+# =========================================
+# 04. 银联及国内支付服务
+# =========================================
+
+# 中国银联、云闪付
++.unionpay.com
++.cup.com.cn
++.95516.com
++.unionpaysecure.com
+
+# 支付宝
++.alipay.com
++.alipay.com.cn
+
+# 财付通
++.tenpay.com
