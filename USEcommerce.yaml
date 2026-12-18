@@ -1,28 +1,268 @@
-# US Ecommerce Services Ruleset (YAML Format)
-payload:
-  - DOMAIN-SUFFIX,amazon.com
-  - DOMAIN-SUFFIX,amazon.co.jp
-  - DOMAIN-SUFFIX,amazon.de
-  - DOMAIN-SUFFIX,amazon.co.uk
-  - DOMAIN-SUFFIX,media-amazon.com
-  - DOMAIN-SUFFIX,amazontrust.com
-  - DOMAIN-SUFFIX,ssl-images-amazon.com
-  - DOMAIN-SUFFIX,ebay.com
-  - DOMAIN-SUFFIX,ebaystatic.com
-  - DOMAIN-SUFFIX,ebayimg.com
-  - DOMAIN-SUFFIX,ebayrtm.com
-  - DOMAIN-SUFFIX,walmart.com
-  - DOMAIN-SUFFIX,walmartimages.com
-  - DOMAIN-SUFFIX,bestbuy.com
-  - DOMAIN-SUFFIX,bbycaststatic.com
-  - DOMAIN-SUFFIX,target.com
-  - DOMAIN-SUFFIX,targetimg1.com
-  - DOMAIN-SUFFIX,etsy.com
-  - DOMAIN-SUFFIX,newegg.com
-  - DOMAIN-SUFFIX,bhphotovideo.com
-  - DOMAIN-SUFFIX,zappos.com
-  - DOMAIN-SUFFIX,6pm.com
-  - DOMAIN-SUFFIX,nike.com
-  - DOMAIN-SUFFIX,adidas.com
-  - DOMAIN-SUFFIX,stockx.com
-  - DOMAIN-SUFFIX,goat.com
+# ==================================================
+# US Ecommerce & Shopping - Clash / Mihomo
+# Author: Shawn
+# Version: V3.0
+# Updated: 2026-12-18
+# Behavior: classical
+# Format: text
+# Policy: US Shopping / 美国购物
+# Total Domains: 122
+# ==================================================
+#
+# 美国电商、零售、电子产品、办公用品及潮流购物
+# 建议使用独立美国购物策略组，保持代理出口稳定
+# PayPal、美国银行及专项流媒体规则优先匹配
+# 不包含日本、德国、英国 Amazon 主站
+#
+# ==================================================
+
+# =========================================
+# 1. Amazon US（美国亚马逊）
+# =========================================
+
+# 核心购物网站及短链接
+DOMAIN-SUFFIX,amazon.com
+DOMAIN-SUFFIX,amzn.com
+DOMAIN-SUFFIX,amzn.to
+DOMAIN-SUFFIX,a2z.com
+
+# 商品图片、静态资源及 CDN
+DOMAIN-SUFFIX,images-amazon.com
+DOMAIN-SUFFIX,ssl-images-amazon.com
+DOMAIN-SUFFIX,media-amazon.com
+DOMAIN-SUFFIX,amazon-adsystem.com
+
+# 证书相关服务
+DOMAIN-SUFFIX,amazontrust.com
+
+# 支付及关联服务
+DOMAIN-SUFFIX,amazonpay.com
+DOMAIN-SUFFIX,amazontours.com
+DOMAIN-SUFFIX,amazon.jobs
+DOMAIN-SUFFIX,createspace.com
+DOMAIN-SUFFIX,seattlespheres.com
+
+# Zappos、6PM（鞋服电商）
+DOMAIN-SUFFIX,zappos.com
+DOMAIN-SUFFIX,6pm.com
+
+# Whole Foods Market（全食超市）
+DOMAIN-SUFFIX,wholefoods.com
+DOMAIN-SUFFIX,wholefoodsmarket.com
+DOMAIN-SUFFIX,wfm.com
+DOMAIN-SUFFIX,wholekidsfoundation.org
+DOMAIN-SUFFIX,wholeplanetfoundation.org
+
+# 关联影音及数字内容业务
+DOMAIN-SUFFIX,boxofficemojo.com
+DOMAIN-SUFFIX,imdb.com
+DOMAIN-SUFFIX,audible.com
+
+# =========================================
+# 2. Best Buy（百思买）
+# =========================================
+
+# 核心购物网站
+DOMAIN-SUFFIX,bestbuy.com
+DOMAIN-SUFFIX,bestbuyus.com
+DOMAIN-SUFFIX,bestbuystores.com
+DOMAIN-SUFFIX,bestbuy.info
+
+# 静态资源及 CDN
+DOMAIN-SUFFIX,bbycaststatic.com
+DOMAIN-SUFFIX,gsccdn.com
+DOMAIN-SUFFIX,gslink.us
+
+# 企业采购及商务服务
+DOMAIN-SUFFIX,bestbuybusiness.com
+DOMAIN-SUFFIX,bestbuybusinessadvantageaccount.com
+DOMAIN-SUFFIX,bestbuy-int.com
+DOMAIN-SUFFIX,bestbuy24x7solutions.com
+DOMAIN-SUFFIX,bestbuysolutions.net
+
+# 会员、积分、礼品卡及以旧换新
+DOMAIN-SUFFIX,mybestbuy.com
+DOMAIN-SUFFIX,mybestbuyclaims.com
+DOMAIN-SUFFIX,bestbuyrewards.com
+DOMAIN-SUFFIX,myrewardzone.com
+DOMAIN-SUFFIX,myrz.com
+DOMAIN-SUFFIX,bestbuytradein.com
+DOMAIN-SUFFIX,bestbuy-giftcard.info
+
+# Geek Squad 技术支持及售后关联域名
+DOMAIN-SUFFIX,geeksquad.com
+DOMAIN-SUFFIX,geeksquad.net
+DOMAIN-SUFFIX,geeksquad.cc
+DOMAIN-SUFFIX,geeksquad.tv
+DOMAIN-SUFFIX,geeksquadcares.com
+DOMAIN-SUFFIX,geeksquadcentral.com
+DOMAIN-SUFFIX,geeksquadforums.com
+DOMAIN-SUFFIX,geeksquadonline.com
+DOMAIN-SUFFIX,geeksquadprotectionplan.org
+DOMAIN-SUFFIX,geeksquadservices.org
+DOMAIN-SUFFIX,geeksquadwebroot.org
+DOMAIN-SUFFIX,geek-squad-support.com
+DOMAIN-SUFFIX,geek-squad.net
+DOMAIN-SUFFIX,geek-squad.org
+DOMAIN-SUFFIX,geek-squads.net
+DOMAIN-SUFFIX,onlinegeeksquad.com
+DOMAIN-SUFFIX,bestbuysgeeksquad.com
+
+# 关联技术及创新服务
+DOMAIN-SUFFIX,bestbuygsm.com
+DOMAIN-SUFFIX,bestbuyideax.com
+
+# 家电、影音及关联品牌
+DOMAIN-SUFFIX,bestbuy-audio.com
+DOMAIN-SUFFIX,bestbuycoffeemakers.com
+DOMAIN-SUFFIX,pacifickitchenandhome.com
+DOMAIN-SUFFIX,rocketfishproducts.com
+DOMAIN-SUFFIX,initproducts.com
+DOMAIN-SUFFIX,unbrandedproducts.com
+DOMAIN-SUFFIX,magnoliaav.com.cn
+
+# 二手、清仓及回收业务
+DOMAIN-SUFFIX,cowboom.com
+DOMAIN-SUFFIX,dealtree.org
+DOMAIN-SUFFIX,techliquidators.com
+
+# 招聘、企业文化及公益服务
+DOMAIN-SUFFIX,bestbuy-jobs.com
+DOMAIN-SUFFIX,bestbuy-communityrelations.com
+DOMAIN-SUFFIX,bestbuycharityclassic.com
+DOMAIN-SUFFIX,bestbuyethics.com
+DOMAIN-SUFFIX,bestbuyphotoworkshoptours.com
+DOMAIN-SUFFIX,wolfatbestbuy.com
+DOMAIN-SUFFIX,wolfatbestbuy.net
+
+# 加拿大站点及历史关联业务
+DOMAIN-SUFFIX,bestbuy.ca
+DOMAIN-SUFFIX,bestbuycanada.ca
+DOMAIN-SUFFIX,bestbuycanada.com
+DOMAIN-SUFFIX,bestbuycanadaltd.ca
+DOMAIN-SUFFIX,bestbuyforbusiness.ca
+DOMAIN-SUFFIX,bestbuyrewardzone.ca
+DOMAIN-SUFFIX,bienvenuechezbestbuy.ca
+DOMAIN-SUFFIX,welcometobestbuy.ca
+DOMAIN-SUFFIX,futureshop.ca
+DOMAIN-SUFFIX,geeksquad.ca
+DOMAIN-SUFFIX,gscanada.info
+
+# 墨西哥及西班牙语站点
+DOMAIN-SUFFIX,bestbuy.com.mx
+DOMAIN-SUFFIX,tiendabestbuy.com
+
+# 历史及相似拼写域名
+# 从原版保留，当前有效性和归属待核实
+DOMAIN-SUFFIX,bestbhy.com
+DOMAIN-SUFFIX,bestbuys.com
+DOMAIN-SUFFIX,besztbuy.com
+DOMAIN-SUFFIX,bextbuy.com
+DOMAIN-SUFFIX,www-bestbuystores.com
+
+# =========================================
+# 3. Walmart（沃尔玛）
+# =========================================
+
+# 核心购物网站及静态资源
+DOMAIN-SUFFIX,walmart.com
+DOMAIN-SUFFIX,walmartimages.com
+DOMAIN-SUFFIX,wmbt.com
+
+# =========================================
+# 4. Target（塔吉特）
+# =========================================
+
+# 核心购物网站
+DOMAIN-SUFFIX,target.com
+
+# 商品图片及 CDN
+DOMAIN-SUFFIX,targetimg1.com
+DOMAIN-SUFFIX,target.scene7.com
+
+# =========================================
+# 5. Costco（开市客）
+# =========================================
+
+# 核心购物及会员服务
+DOMAIN-SUFFIX,costco.com
+
+# 汽车及旅游服务
+DOMAIN-SUFFIX,costcoauto.com
+DOMAIN-SUFFIX,costcotravel.com
+
+# =========================================
+# 6. Staples（史泰博）
+# =========================================
+
+# 核心购物及办公用品零售
+DOMAIN-SUFFIX,staples.com
+
+# 企业采购及商务服务
+DOMAIN-SUFFIX,staplesadvantage.com
+
+# =========================================
+# 7. eBay（易贝）
+# =========================================
+
+# 核心购物网站
+DOMAIN-SUFFIX,ebay.com
+
+# 商品图片、静态资源及关联服务
+DOMAIN-SUFFIX,ebaystatic.com
+DOMAIN-SUFFIX,ebayimg.com
+DOMAIN-SUFFIX,ebayrtm.com
+
+# =========================================
+# 8. Electronics（电子产品购物）
+# =========================================
+
+# Newegg（新蛋）
+DOMAIN-SUFFIX,newegg.com
+
+# B&H Photo Video（摄影及电子产品）
+DOMAIN-SUFFIX,bhphotovideo.com
+
+# =========================================
+# 9. Department Stores（百货零售）
+# =========================================
+
+# Macy's（梅西百货）
+DOMAIN-SUFFIX,macys.com
+
+# =========================================
+# 10. Fashion & Sports（鞋服及时尚运动）
+# =========================================
+
+# Nike（耐克）
+DOMAIN-SUFFIX,nike.com
+
+# Adidas（阿迪达斯）
+DOMAIN-SUFFIX,adidas.com
+
+# Tory Burch（时尚品牌）
+DOMAIN-SUFFIX,toryburch.com
+
+# Arc'teryx（始祖鸟）
+DOMAIN-SUFFIX,arcteryx.com
+
+# =========================================
+# 11. Sneakers & Streetwear（球鞋及潮流）
+# =========================================
+
+# StockX
+DOMAIN-SUFFIX,stockx.com
+
+# GOAT
+DOMAIN-SUFFIX,goat.com
+
+# =========================================
+# 12. Other Marketplace（其他电商平台）
+# =========================================
+
+# Etsy（手工艺品及个性化商品）
+DOMAIN-SUFFIX,etsy.com
+
+# ==================================================
+# END OF RULESET
+# ==================================================
