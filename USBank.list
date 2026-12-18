@@ -1,0 +1,240 @@
+# ==================================================
+# US Financial Services - Clash / Mihomo
+# Author: Shawn
+# Version: V3.0
+# Updated: 2026-12-18
+# Behavior: domain
+# Format: text
+# Policy: US Bank / 美国金融
+# Total Domains: 86
+# ==================================================
+#
+# 【规则用途】
+# 美国银行、信用卡、券商、数字银行、征信及支付服务
+#
+# 【匹配方式】
+# 使用 +.domain.com 匹配主域名及各级子域名
+# 不使用宽泛的 DOMAIN-KEYWORD，降低误匹配
+#
+# 【分流建议】
+# 使用独立美国金融策略组，避免非预期的出口切换
+# PayPal 如有独立策略，应优先匹配 PayPal 规则
+# 优先于美国购物、通用国际代理及最终兜底规则
+#
+# 【维护说明】
+# Domain + Text，兼顾匹配效率和维护便利性
+# 部分原有历史关联域名的归属及有效性待核实
+# 部分金融机构域名同时覆盖全球业务
+#
+# ==================================================
+
+# =========================================
+# 01. Major Banks（主要银行及信用卡）
+# =========================================
+
+# Chase / JPMorgan（摩根大通）
++.chase.com
++.chasecdn.com
++.jpmorganchase.com
++.jpmorgan.com
+
+# American Express / Amex（美国运通）
++.americanexpress.com
++.amex.com
++.amex-services.com
++.aexp-static.com
++.aexp.com
+
+# Bank of America（美国银行）
++.bankofamerica.com
++.bofa.com
++.mbna.com
+
+# Citi（花旗银行）
++.citi.com
++.citibank.com
++.citicards.com
++.citigroup.com
++.citirewards.com
+
+# Wells Fargo（富国银行）
++.wellsfargo.com
++.wellsfargomedia.com
++.wf.com
+
+# U.S. Bank（美国合众银行）
++.usbank.com
++.usbpayment.com
+
+# Discover
++.discover.com
++.discovercard.com
+
+# Capital One
++.capitalone.com
+
+# Barclays US（巴克莱银行）
++.barclays.com
++.barclaycardus.com
++.barclaysus.com
+
+# PNC Bank
++.pnc.com
+
+# Truist Bank
++.truist.com
+
+# TD Bank
++.tdbank.com
++.td.com
+
+# Fifth Third Bank
++.53.com
+
+# Citizens Bank
++.citizensbank.com
+
+# Huntington Bank
++.huntington.com
++.huntingtonbank.com
+
+# Regions Bank
++.regions.com
+
+# =========================================
+# 02. Credit Cards & Consumer Finance
+# 信用卡及消费金融
+# =========================================
+
+# Synchrony Bank
++.synchrony.com
++.mysynchrony.com
++.synchronybank.com
+
+# Bread Financial / Comenity Bank
++.breadfinancial.com
++.comenity.net
++.comenity.com
+
+# =========================================
+# 03. Brokerage & Investment
+# 券商及投资服务
+# =========================================
+
+# Charles Schwab（嘉信理财）
++.schwab.com
++.schwabcdn.com
++.schwabplan.com
+
+# Fidelity（富达投资）
++.fidelity.com
++.fidelity.net
++.fmr.com
++.401k.com
+
+# Vanguard（先锋集团）
++.vanguard.com
+
+# Morgan Stanley（摩根士丹利）
++.morganstanley.com
++.morganstanleyclientserv.com
+
+# E*TRADE
++.etrade.com
+
+# Robinhood
++.robinhood.com
+
+# =========================================
+# 04. Digital Banking & Credit Unions
+# 数字银行及信用合作社
+# =========================================
+
+# SoFi
++.sofi.com
++.soficdn.net
++.sofi.glassboxdigital.io
+
+# Revolut
++.revolut.com
+
+# Ally Bank
++.ally.com
+
+# Alliant Credit Union
++.alliantcreditunion.org
++.alliantcreditunion.com
+
+# Navy Federal Credit Union
++.navyfederal.org
+
+# Pentagon Federal Credit Union
++.penfed.org
+
+# Goldman Sachs Marcus（高盛数字银行）
++.marcus.com
++.marcusbygoldmansachs.com
+
+# =========================================
+# 05. Credit Bureaus & Financial Tools
+# 征信机构及金融工具
+# =========================================
+
+# Experian（益博睿）
++.experian.com
++.experian.net
++.experiancs.com
+
+# TransUnion（环联）
++.transunion.com
++.transunion.net
+
+# Equifax（艾可菲）
++.equifax.com
+
+# 美国官方授权信用报告平台
++.annualcreditreport.com
+
+# ChexSystems（银行账户征信）
++.chexsystems.com
+
+# Intuit（金融及税务工具）
++.intuit.com
+
+# Credit Karma
++.creditkarma.com
+
+# myFICO
++.myfico.com
+
+# =========================================
+# 06. Payments & Infrastructure
+# 支付服务及金融基础设施
+# =========================================
+
+# Zelle
++.zellepay.com
+
+# Plaid（金融账户连接服务）
++.plaid.com
+
+# PayPal
+# 如设置独立 PayPal 策略，应优先匹配该规则集
++.paypal.com
++.paypalobjects.com
+
+# Venmo
++.venmo.com
+
+# Cash App
++.cash.app
++.cash.me
+
+# Square Payment
++.square.com
++.squareup.com
+
+# ==================================================
+# END OF RULESET
+# Total Domains: 86
+# ==================================================
